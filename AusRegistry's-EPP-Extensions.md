@@ -1,4 +1,4 @@
-This repository hosts the raw RFC .xml files that describe the AusRegistry EPP Extensions.
+This repository hosts the raw .xml files that describe the AusRegistry EPP Extensions.
 
 Rendered .html and .txt versions of these documents are available here:
 
