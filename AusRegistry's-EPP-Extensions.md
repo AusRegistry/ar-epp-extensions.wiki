@@ -91,7 +91,7 @@ Rendered .html and .txt versions of these documents are available here:
  <tr>
   <td>Internationalised Domain Names in Applications Extension:</td>
   <td></td>
-  <td><a href="http://ausregistry.github.io/doc/Domain%20Expiry%20Synchronisation%20Extension%20Mapping%20for%20the%20Extensible%20Provisioning%20Protocol.docx">idnadomain-1.0.docx</a></td>
+  <td><a href="http://ausregistry.github.io/doc/IDNA%20Domain%20Extension%20Mapping%20for%20the%20Extensible%20Provisioning%20Protocol.docx">idnadomain-1.0.docx</a></td>
  </tr>
  <tr>
   <td>Domain Variant Extension Version 1.0:</td>
