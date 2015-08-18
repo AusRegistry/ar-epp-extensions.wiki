@@ -69,6 +69,7 @@ Rendered .html and .txt versions of these documents are available here:
  </tr>
  <tr>
   <td>AR domain EPP extensions:</td>
+  <td></td>
   <td><a href="http://ausregistry.github.io/doc/ar-domain-epp-extensions.txt">ar-domain-epp-extensions.txt</a></td>
  </tr>
  <tr>
