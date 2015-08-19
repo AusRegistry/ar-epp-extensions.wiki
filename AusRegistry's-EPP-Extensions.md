@@ -1,4 +1,4 @@
-The documents that describe the EPP Extension Mapping supported by ARI Registry.
+The documents that describe the EPP Extension Mappings supported by Ausregistry.
 
 <table>
  <tr>
