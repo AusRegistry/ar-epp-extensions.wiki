@@ -1,6 +1,4 @@
-This repository hosts the raw .xml files that describe the AusRegistry EPP Extensions.
-
-Rendered .html and .txt versions of these documents are available here:
+The documents that describe the EPP Extension Mapping supported by ARI Registry.
 
 <table>
  <tr>
@@ -104,4 +102,3 @@ Rendered .html and .txt versions of these documents are available here:
   <td><a href="http://ausregistry.github.io/doc/Variant%20Protocol%20Extension%20for%20the%20Extensible%20Provisioning%20Protocol.docx">viext-1.0.docx</a></td>
  </tr>
 </table>
-Alternatively, [view the source](http://github.com/AusRegistry/ar-epp-extensions) to access the raw .xml files.
